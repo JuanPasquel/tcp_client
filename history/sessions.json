@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "start_time": "2025-08-11T13:41:03.053571",
+    "server_info": "localhost:12345",
+    "end_time": "2025-08-11T13:42:56.320165",
+    "queries_count": 0
+  },
+  {
+    "id": 2,
+    "start_time": "2025-08-11T13:44:56.695878",
+    "server_info": "localhost:12345",
+    "end_time": "2025-08-11T13:45:17.341508",
+    "queries_count": 0
+  },
+  {
+    "id": 3,
+    "start_time": "2025-08-11T13:57:39.174851",
+    "server_info": "localhost:12345",
+    "end_time": "2025-08-11T14:18:02.844484",
+    "queries_count": 0
+  }
+]
